@@ -20,11 +20,11 @@
 
 // Escreva o código do Bloco 1 abaixo:
 
-// 1
+// 1.1
 const titulo = document.querySelector("h1");
 console.log(titulo)
 
-//2
+//1.2
 const usuarioNome = document.querySelector("#usuario-nome");
 const usuarioCargo = document.querySelector("#usuario-cargo");
 const usuarioStatus = document.querySelector("#usuario-status");
@@ -48,8 +48,14 @@ console.log(usuarioStatus);
 
 // Escreva o código do Bloco 2 abaixo:
 
+//2.1
+usuarioNome.textContent = "Jânio Carlos";
 
+//2.2
+usuarioCargo.textContent = "Desenvolvedor Front-End Júnior";
 
+//2.3
+usuarioStatus.textContent = "Disponível para Projetos";
 
 
 /* ==========================================================================
