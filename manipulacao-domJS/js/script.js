@@ -79,8 +79,19 @@ usuarioStatus.textContent = "Disponível para Projetos";
 
 // Escreva o código do Bloco 3 abaixo:
 
+//3.1
+const tarefas = document.querySelectorAll('.tarefa-item');
+console.log(tarefas.length);
 
+// 3.2
+tarefas.forEach(function(tarefa, index) {
+   tarefa.textContent = `${(index + 1)}. ${tarefa.textContent}`; 
+})   
+console.log(tarefas)
 
+// 3.3
+const notificacao = document.querySelector('#painel-notificacao')
+notificacao.innerHTML = "<strong>URGENTE:</strong> Manutenção hoje às 22h.";
 
 
 /* ==========================================================================
