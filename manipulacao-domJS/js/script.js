@@ -113,4 +113,15 @@ notificacao.innerHTML = "<strong>URGENTE:</strong> Manutenção hoje às 22h.";
 
 // Escreva o código do Bloco 4 abaixo:
 
+//4.1
+const avatarUsuario = document.querySelector('#avatar-usuario');
+console.log(avatarUsuario);
 
+//4.2
+avatarUsuario.setAttribute('src', 'https://avatars.githubusercontent.com/u/336725611?v=4')
+avatarUsuario.setAttribute('alt', 'Foto de perfil do GitHub do usuario Jânio Carlos. Personagem Shinji Ikari na foto.')
+
+//4.3
+const botaoLink = document.querySelector('#link-portfolio');
+botaoLink.setAttribute('href', 'https://github.com/JanioCarlosJr');
+botaoLink.setAttribute('target', '_blank');
